@@ -1,0 +1,6 @@
+# The Quartus installer is large (~6.6 GB) — users download it themselves
+Quartus-lite-*.tar
+
+# Keep the projects/ folder in the repo, but not its contents (user designs)
+projects/*
+!projects/.gitkeep
